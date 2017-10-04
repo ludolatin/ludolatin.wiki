@@ -1,0 +1,1 @@
+# This describes the resources that make up the official LudoLatin REST API v1. If you have any problems or requests please contact [support](https://www.ludolatin.com/contact)
